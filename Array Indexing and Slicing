@@ -1,0 +1,13 @@
+a1 = np.array([10,20,30,40,50])
+
+#Print the first 3 elements.
+print(x[:3])
+
+#Print the last 2 elements.
+print(x[4:])
+
+#Reverse the array.
+print(x[5::-1])
+
+#Extract every second element starting from the first element.
+print(x[::2])
