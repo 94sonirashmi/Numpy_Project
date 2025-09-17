@@ -1,2 +1,2 @@
-# Numpy_Project
-My first Numpy project.
+# Numpy_Staters
+My first Numpy projects.
